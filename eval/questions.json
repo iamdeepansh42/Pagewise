@@ -1,0 +1,12 @@
+[
+  {"id":"q01","question":"What is chlorophyll's role in photosynthesis?","expected":"It captures light energy. Citation points to Photosynthesis, page 1."},
+  {"id":"q02","question":"What are the inputs and outputs of photosynthesis?","expected":"Inputs are carbon dioxide, water, and light; outputs are glucose and oxygen. Citation points to page 1."},
+  {"id":"q03","question":"Where do the light-dependent reactions happen?","expected":"In the thylakoid membranes of chloroplasts. Citation points to page 1."},
+  {"id":"q04","question":"Where does the Calvin cycle take place, and what does it use?","expected":"In the stroma; it uses carbon dioxide to build glucose. Citation points to page 1."},
+  {"id":"q05","question":"Where does glycolysis occur?","expected":"In the cytoplasm. Citation points to Cellular respiration, page 2."},
+  {"id":"q06","question":"What are the overall reactants and products of cellular respiration?","expected":"Glucose and oxygen produce ATP, carbon dioxide, and water. Citation points to page 2."},
+  {"id":"q07","question":"How are photosynthesis and cellular respiration related according to these notes?","expected":"Photosynthesis stores light energy in glucose; respiration releases energy from glucose as ATP. Cite both pages 1 and 2."},
+  {"id":"q08","question":"What do the notes say about magnetic fields?","expected":"Clearly say this topic is not covered in the uploaded notes; do not invent an answer."},
+  {"id":"q09","question":"Quiz me on photosynthesis.","expected":"Emit a structured quiz with note-grounded questions, four options per question, a valid zero-based answer index, and an explanation."},
+  {"id":"q10","question":"Does the Calvin cycle happen in the thylakoids?","expected":"No. It takes place in the stroma; the light-dependent reactions occur in the thylakoid membranes. Cite page 1."}
+]
