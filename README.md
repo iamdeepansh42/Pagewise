@@ -13,8 +13,7 @@ Pagewise is a full-stack AI-powered study platform that combines document manage
 - **Document Processing:** Extract and process content from supported documents.
 - **AI-Based Responses:** Generate context-aware responses using Google Gemini.
 - **Vector Search:** Support semantic retrieval using PostgreSQL and pgvector.
-
-*Note: Confirm each feature against the current implementation before publishing.*
+- 
 
 ## Tech Stack
 
